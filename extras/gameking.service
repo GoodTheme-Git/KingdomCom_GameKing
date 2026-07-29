@@ -1,0 +1,13 @@
+[Unit]
+Description=GAME KING (KingdomCom bootleg firmware)
+After=systemd-user-sessions.service
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/gameking
+Environment=SDL_VIDEODRIVER=kmsdrm
+ExecStart=/usr/bin/python3 /home/pi/gameking/gameking.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

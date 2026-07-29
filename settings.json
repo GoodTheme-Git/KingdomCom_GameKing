@@ -1,0 +1,69 @@
+{
+  "ui_size": "small",
+  "chipset": true,
+  "update_url": "https://brainpad.taila6def0.ts.net/",
+  "pad_layout": "nintendo",
+  "webapps": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org"
+    },
+    {
+      "title": "Internet Archive",
+      "url": "https://archive.org"
+    },
+    {
+      "title": "BBC Weather",
+      "url": "https://www.bbc.co.uk/weather"
+    },
+    {
+      "title": "BBC News",
+      "url": "https://www.bbc.co.uk/news"
+    },
+    {
+      "title": "Lichess",
+      "url": "https://lichess.org"
+    },
+    {
+      "title": "Radio Garden",
+      "url": "https://radio.garden"
+    },
+    {
+      "title": "Twitch",
+      "url": "https://www.twitch.tv"
+    },
+    {
+      "title": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org"
+    },
+    {
+      "title": "Photopea",
+      "url": "https://www.photopea.com"
+    },
+    {
+      "title": "Excalidraw",
+      "url": "https://excalidraw.com"
+    },
+    {
+      "title": "Hacker News",
+      "url": "https://news.ycombinator.com"
+    },
+    {
+      "title": "Project Gutenberg",
+      "url": "https://www.gutenberg.org"
+    },
+    {
+      "title": "Monkeytype",
+      "url": "https://monkeytype.com"
+    },
+    {
+      "title": "Google",
+      "url": "https://www.google.com"
+    },
+    {
+      "title": "YouTube",
+      "url": "https://www.youtube.com"
+    }
+  ],
+  "disk_autorun": true
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Glimmer",
+  "entry": "glimmer.py",
+  "publisher": "British Innovation Electrical",
+  "media": "A GameKing KDS Disk",
+  "systems": ["GameKing", "GS1"],
+  "players": "1-2",
+  "year": "2004",
+  "blurb": "Drift the night sky, gather glims, feed the beacon. The stars you light stay lit. No timer, no losing."
+}

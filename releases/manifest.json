@@ -1,0 +1,16 @@
+{
+  "build": "1.2.3",
+  "files": [
+    {
+      "name": "gameking.py",
+      "sha256": "bebeb271e96c27f00934d29650087aa1cf6d3ee537bd0629aa45d0f5f75e261f"
+    },
+    {
+      "name": "gkchipset.py",
+      "sha256": "0b58ed8c59339685c0159df9c82cfcb53c5942a887a039f7b501fedb470b6dad"
+    }
+  ],
+  "file": "gameking.py",
+  "sha256": "bebeb271e96c27f00934d29650087aa1cf6d3ee537bd0629aa45d0f5f75e261f",
+  "codename": "Anywaysies Watch"
+}
